@@ -38,3 +38,5 @@ Joost kwam naar me toe om een checkpoint te gaan doen. Hij gaf toen aan dat ik b
 Door dit gesprek kwam ik erachter dat ik meer goede bewijslast had dan ik dacht. Dit gaf me de hoop dat ik het assessment misschien wel zou halen als ik nu meer erachteraan ging en dit deed ik ook.
 
 Om dit verhaal te concluderen, dit zou allemaal veel beter gegaan zijn als ik gewoon erachteraan ging vanaf het begin in plaats van mezelf excuses geven om iets niet te hoeven doen. Ik wil dit mijn leerdoel maken omdat dit een belangrijk aspect is van een HBO opleiding en ik dit eigenlijk al zou moeten doen.
+
+Ik ga hier na de assessments meteen mee beginnen.
