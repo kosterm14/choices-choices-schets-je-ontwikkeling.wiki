@@ -42,6 +42,16 @@ Om dit verhaal te concluderen, dit zou allemaal veel beter gegaan zijn als ik ge
 Ik ga hier na de assessments meteen mee beginnen in alle situaties waarin ik accountability zou moet nemen. Ik weet nu nog niet echt waar dat zou zijn maar ik weet vrij zeker dat ik het meteen merk als ik dit niet doe. Net zoals bij de checkpoints.
 
 ### Feedback
-Ik kreeg feedback op mijn leerdoel tijdens een overleg:
+Ik kreeg feedback op mijn leerdoel tijdens een overleg, deze is hier te vinden:
 
 Maak deadlines voor jezelf in de sprint of opdracht. Er staat een uiteindelijke deadline waarbij alles af moet zijn maar als je nou je opdracht in kleine opdrachten opsplitst. Wat ik hiermee wil zeggen is dat je bijvoorbeeld binnenkort de meesterproef hebt en daar heb je tig weken om eraan. Je kan bijvoorbeeld dan de eerste 2 weken werken aan je onderzoek naar een framework en headless cms.  Dan kan je daar ook bewijslast voor verzamelen en dan al checkpoints voor schrijven en doen.
+
+Ik heb hem ook feedback op zijn leerdoelen gegeven, deze is hieronder te zien:
+-Ik zou beter willen worden in time management
+In een vorige studie heb ik gewerkt met een agenda. Dit heeft me erg veel geholpen met het overzichtelijk houden van mijn taken en deadlines. Ik had nooit het gevoel iets te missen. Ik zou dit gaan doen als ik jou was.
+
+-Beter leren mijn focus te houden met schoolopdrachten
+Ik denk dat dit ligt aan de mensen waarmee je werkt. Ik zou of met andere mensen (waarmee je minder bekend bent waardoor het minder gezellig is) of alleen. Zo wordt je minder afgeleid.
+
+-Ik wil leren om minder te stressen wanneer ik zelfstandig aan het werk ga wanneer iets niet werkt.
+Ik denk dat je dit kan verbeteren door een beter inzicht te krijgen van je eigen capaciteiten. Zo let je de lat niet te hoog en hoef je niet te stressen.
