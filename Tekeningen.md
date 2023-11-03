@@ -40,3 +40,8 @@ Door dit gesprek kwam ik erachter dat ik meer goede bewijslast had dan ik dacht.
 Om dit verhaal te concluderen, dit zou allemaal veel beter gegaan zijn als ik gewoon erachteraan ging vanaf het begin in plaats van mezelf excuses geven om iets niet te hoeven doen. Ik wil dit mijn leerdoel maken omdat dit een belangrijk aspect is van een HBO opleiding en ik dit eigenlijk al zou moeten doen.
 
 Ik ga hier na de assessments meteen mee beginnen in alle situaties waarin ik accountability zou moet nemen. Ik weet nu nog niet echt waar dat zou zijn maar ik weet vrij zeker dat ik het meteen merk als ik dit niet doe. Net zoals bij de checkpoints.
+
+### Feedback
+Ik kreeg feedback op mijn leerdoel tijdens een overleg:
+
+Maak deadlines voor jezelf in de sprint of opdracht. Er staat een uiteindelijke deadline waarbij alles af moet zijn maar als je nou je opdracht in kleine opdrachten opsplitst. Wat ik hiermee wil zeggen is dat je bijvoorbeeld binnenkort de meesterproef hebt en daar heb je tig weken om eraan. Je kan bijvoorbeeld dan de eerste 2 weken werken aan je onderzoek naar een framework en headless cms.  Dan kan je daar ook bewijslast voor verzamelen en dan al checkpoints voor schrijven en doen.
