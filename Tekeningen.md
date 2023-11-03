@@ -20,11 +20,13 @@ Ik focus me er nu op dat ik mijn checkpoints voor semester 3 haal. Ik ben van pl
 In mijn praatplaat is te zien dat ik uit de lift stap op verdieping 3. Dit heb ik gedaan omdat we nu in het derde semester zitten. Het idee van de tekening was dat je zou denken dat je bijna bij de top bent, maar dan zie je dat er nog een hele trap is die je moet beklimmen. Ik heb daarna een deel twee gemaakt waarin je, nadat je eindelijk de trap beklommen hebt, nog een obstakel te zien krijgt. De titel is daarom ook "Not There Yet" omdat er steeds meer komt en het steeds moeilijker wordt en je dus nog niet daar bent waar je zou denken dat je bent.
 
 ### Overleg in duo's
-Ik heb gereflecteerd en een aantal leerdoelen bedacht. Ik heb daarna met een medestudent gediscussieerd over wat ik zou kunnen doen om deze te behalen.
+Ik heb gereflecteerd en mijn belangrijkste leerdoel uitgeschreven. Ik heb daarna met een medestudent gediscussieerd over wat ik zou kunnen doen om deze te behalen.
 
 Leerdoelen:
-* 
-* 
-* 
-* 
-*  
+* Initiatief nemen
+
+Ik had naar mijn gevoel mijn checkpoints niet op hbo niveau behandeld. Ik schreef ze in het begin niet van tevoren en nam nauwelijks de tijd voor ze. Dit terwijl de checkpoints een belangrijk deel zijn van de opleiding. Ik vertelde mezelf dat dit kwam doordat het een nieuwe checkpoint manier was die ik niet goed vond. Ik vertelde mezelf dat dit een goed excuus was en bleef zo door gaan.
+
+Ik besefte uiteindelijk wel na een checkpoint met Joost dat ik de de dag van tevoren de checkpoints moest gaan schrijven omdat ik anders niet adequate bewijslast leverde.
+
+Een paar weken gaan voorbij en de assessments naderen, ik had echter niet het gevoel op veel plekken goede bewijslast te hebben
