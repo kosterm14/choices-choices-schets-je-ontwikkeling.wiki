@@ -22,11 +22,17 @@ In mijn praatplaat is te zien dat ik uit de lift stap op verdieping 3. Dit heb i
 ### Overleg in duo's
 Ik heb gereflecteerd en mijn belangrijkste leerdoel uitgeschreven. Ik heb daarna met een medestudent gediscussieerd over wat ik zou kunnen doen om deze te behalen.
 
-Leerdoelen:
-* Initiatief nemen
+Leerdoel:
+* Accountability nemen
 
 Ik had naar mijn gevoel mijn checkpoints niet op hbo niveau behandeld. Ik schreef ze in het begin niet van tevoren en nam nauwelijks de tijd voor ze. Dit terwijl de checkpoints een belangrijk deel zijn van de opleiding. Ik vertelde mezelf dat dit kwam doordat het een nieuwe checkpoint manier was die ik niet goed vond. Ik vertelde mezelf dat dit een goed excuus was en bleef zo door gaan.
 
 Ik besefte uiteindelijk wel na een checkpoint met Joost dat ik de de dag van tevoren de checkpoints moest gaan schrijven omdat ik anders niet adequate bewijslast leverde.
 
-Een paar weken gaan voorbij en de assessments naderen, ik had echter niet het gevoel op veel plekken goede bewijslast te hebben
+Een paar weken gaan voorbij en de assessments naderen, ik had echter, ondanks dat ik wel gewoon goed de leer- en deeltaken gemaakt hebt, niet het gevoel op veel plekken goede bewijslast te hebben. Ik schreef het maar gewoon af als een herkansing en gaf mezelf het excuus dat het nog lag aan de nieuwe manier van checkpoints. “Als we gewoon een ontwikkeldocument moesten schrijven had ik het sowieso gehaald”. Maar als we eerlijk zijn had ik op dit moment al meer dan genoeg tijd gehad om te wennen aan deze nieuwe manier van checkpoints.
+
+Joost kwam naar me toe om een checkpoint te gaan doen. Hij gaf toen aan dat ik bewijslast van een criteria kon gebruiken in een andere criteria en gaf me een tip voor een goede vervanging voor de bewijslast die ik ging verplaatsen. Ik had meteen 2 extra punten met goede bewijslast en dit zorgde ervoor dat ik nogmaals even ging kijken naar al mijn bewijslast.
+
+Door dit gesprek kwam ik erachter dat ik meer goede bewijslast had dan ik dacht. Dit gaf me de hoop dat ik het assessment misschien wel zou halen als ik nu meer erachteraan ga.
+
+Om dit verhaal te concluderen, dit zou allemaal veel beter gegaan zijn als ik gewoon erachteraan ging vanaf het begin in plaats van mezelf excuses geven om iets niet te hoeven doen. Ik wil dit mijn leerdoel maken omdat dit een belangrijk aspect is van een HBO opleiding en ik dit eigenlijk al zou moeten doen.
