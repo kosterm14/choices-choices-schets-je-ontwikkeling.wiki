@@ -39,4 +39,4 @@ Door dit gesprek kwam ik erachter dat ik meer goede bewijslast had dan ik dacht.
 
 Om dit verhaal te concluderen, dit zou allemaal veel beter gegaan zijn als ik gewoon erachteraan ging vanaf het begin in plaats van mezelf excuses geven om iets niet te hoeven doen. Ik wil dit mijn leerdoel maken omdat dit een belangrijk aspect is van een HBO opleiding en ik dit eigenlijk al zou moeten doen.
 
-Ik ga hier na de assessments meteen mee beginnen.
+Ik ga hier na de assessments meteen mee beginnen in alle situaties waarin ik accountability zou moet nemen. Ik weet nu nog niet echt waar dat zou zijn maar ik weet vrij zeker dat ik het meteen merk als ik dit niet doe. Net zoals bij de checkpoints.
