@@ -31,6 +31,8 @@ Ik besefte uiteindelijk wel na een checkpoint met Joost dat ik de de dag van tev
 
 Een paar weken gaan voorbij en de assessments naderen, ik had echter, ondanks dat ik wel gewoon goed de leer- en deeltaken gemaakt hebt, niet het gevoel op veel plekken goede bewijslast te hebben. Ik schreef het maar gewoon af als een herkansing en gaf mezelf het excuus dat het nog lag aan de nieuwe manier van checkpoints. “Als we gewoon een ontwikkeldocument moesten schrijven had ik het sowieso gehaald”. Maar als we eerlijk zijn had ik op dit moment al meer dan genoeg tijd gehad om te wennen aan deze nieuwe manier van checkpoints.
 
+De reden hiervoor was dat ik in de ontwikkeldocumenten echt het gevoel had mezelf goed uit te kunnen leggen. De checkpoints voelde meer als een samenvatting en dit wou ik niet doen. Ik besefte me niet goed dat ik de ontwikkeldocument tekst gewoon in mijn wiki kon zetten en deze kon linken als bewijslast in mijn portflow zoals ik hier gedaan heb. Er was eigenlijk helemaal niks veranderd, ik vertelde mezelf dat gewoon om een reden te hebben.
+
 Joost kwam naar me toe om een checkpoint te gaan doen. Hij gaf toen aan dat ik bewijslast van een criteria kon gebruiken in een andere criteria en gaf me een tip voor een goede vervanging voor de bewijslast die ik ging verplaatsen. Ik had meteen 2 extra punten met goede bewijslast en dit zorgde ervoor dat ik nogmaals even ging kijken naar al mijn bewijslast.
 
 Door dit gesprek kwam ik erachter dat ik meer goede bewijslast had dan ik dacht. Dit gaf me de hoop dat ik het assessment misschien wel zou halen als ik nu meer erachteraan ga.
